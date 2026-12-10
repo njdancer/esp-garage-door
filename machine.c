@@ -48,7 +48,7 @@ void machine_handle_event(machine_event_t event) {
       }
     }
   } else {
-    printf("Machine ignored event %s while %s",
+    printf("Machine ignored event %s while %s\n",
            machine_event_description(event),
            machine_state_description(g_current_state));
   }
